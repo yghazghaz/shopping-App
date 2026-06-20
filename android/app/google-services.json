@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "1071141880198",
+    "project_id": "e-commerce-e5b51",
+    "storage_bucket": "e-commerce-e5b51.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1071141880198:android:fb6a50ee55c34c49a1ec07",
+        "android_client_info": {
+          "package_name": "com.example.shopping_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBBGRPbBwSJ4C_3R7HHdisxZDL1XJyZ8kg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1071141880198:android:8c378fd2d1e31ae0a1ec07",
+        "android_client_info": {
+          "package_name": "com.example.shopping_app_new"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBBGRPbBwSJ4C_3R7HHdisxZDL1XJyZ8kg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
